@@ -1,5 +1,5 @@
 // Auto-generated list of creatable Roblox classes.
-// Updated as of 0.748.0.7481528
+// Updated as of 0.749.0.7491426
 
 using System;
 
@@ -203,12 +203,12 @@ namespace RobloxFiles
 
     public class AnimationPlayer : Instance
     {
-        public Content AnimationContent;
-        public bool AutoPlay;
-        public bool Enabled;
-        public bool Loop;
+        public Content AnimationContent = Content.None;
+        public bool AutoPlay = true;
+        public bool Enabled = true;
+        public bool Loop = true;
         public byte[] ParametersSerialize;
-        public float Speed;
+        public float Speed = 1;
         public string Track;
     }
 
@@ -303,6 +303,7 @@ namespace RobloxFiles
         public float Glare = 0;
         public float Haze = 0;
         public float Offset = 0;
+        public float StartDistance = 0;
     }
 
     public class Attachment : Instance
@@ -496,6 +497,7 @@ namespace RobloxFiles
     public class AudioRecorder : Instance
     {
         public bool IsRecording;
+        public AudioChannelLayout Layout = AudioChannelLayout.Stereo;
     }
 
     public class AudioReverb : Instance
@@ -619,12 +621,13 @@ namespace RobloxFiles
         public bool EnableSprinting;
         public bool EnableSwimming;
         public bool EnableTurning;
+        public bool HighFidelityMotionEnabled;
     }
 
     public class AvatarAccessoryRules : Instance
     {
         public AvatarSettingsAccessoryMode AccessoryMode = AvatarSettingsAccessoryMode.PlayerChoice;
-        public long BackAccessoryOverride = -1;
+        public long BackAccessoryOverrideStorage;
 
         [Obsolete("Use `HairAccessoryOverride` instead.")]
         public AvatarSettingsCustomAccessoryMode CustomAccessoryMode;
@@ -681,15 +684,15 @@ namespace RobloxFiles
         public bool EnableSound = true;
         public bool EnableSpawnEffects = true;
         public bool EnableVFX = true;
-        public long FaceAccessoryOverride = -1;
-        public long FrontAccessoryOverride = -1;
-        public long HairAccessoryOverride = -1;
-        public long HeadAccessoryOverride = -1;
+        public long FaceAccessoryOverrideStorage;
+        public long FrontAccessoryOverrideStorage;
+        public long HairAccessoryOverrideStorage;
+        public long HeadAccessoryOverrideStorage;
         public Vector3 LimitBounds = Vector3.zero;
         public AvatarSettingsAccessoryLimitMethod LimitMethod = AvatarSettingsAccessoryLimitMethod.Remove;
-        public long NeckAccessoryOverride = -1;
-        public long ShoulderAccessoryOverride = -1;
-        public long WaistAccessoryOverride = -1;
+        public long NeckAccessoryOverrideStorage;
+        public long ShoulderAccessoryOverrideStorage;
+        public long WaistAccessoryOverrideStorage;
     }
 
     public class AvatarAnimationRules : Instance
@@ -698,7 +701,7 @@ namespace RobloxFiles
         public AvatarSettingsAnimationClipsMode AnimationClipsMode;
 
         public AvatarSettingsAnimationPacksMode AnimationPacksMode = AvatarSettingsAnimationPacksMode.PlayerChoice;
-        public long ClimbAnimationOverride = -1;
+        public long ClimbAnimationOverrideStorage;
 
         [Obsolete("Use `ClimbAnimationOverride` instead.")]
         public bool CustomClimbAnimationEnabled;
@@ -760,15 +763,15 @@ namespace RobloxFiles
         [Obsolete("Use `WalkAnimationOverride` instead.")]
         public long CustomWalkAnimationId;
 
-        public long FallAnimationOverride = -1;
-        public long IdleAltAnimationOverride = -1;
-        public long IdleAnimationOverride = -1;
-        public long JumpAnimationOverride = -1;
-        public long MoodAnimationOverride = -1;
-        public long RunAnimationOverride = -1;
-        public long SwimAnimationOverride = -1;
-        public long SwimIdleAnimationOverride = -1;
-        public long WalkAnimationOverride = -1;
+        public long FallAnimationOverrideStorage;
+        public long IdleAltAnimationOverrideStorage;
+        public long IdleAnimationOverrideStorage;
+        public long JumpAnimationOverrideStorage;
+        public long MoodAnimationOverrideStorage;
+        public long RunAnimationOverrideStorage;
+        public long SwimAnimationOverrideStorage;
+        public long SwimIdleAnimationOverrideStorage;
+        public long WalkAnimationOverrideStorage;
     }
 
     public class AvatarBodyRules : Instance
@@ -870,17 +873,17 @@ namespace RobloxFiles
         public NumberRange CustomWidthScale;
 
         public NumberRange CustomWorldHeight = new NumberRange(5.5f);
-        public long HeadOverride = -1;
+        public long HeadOverrideStorage;
 
         [Obsolete]
         public bool KeepPlayerHead;
 
-        public long LeftArmOverride = -1;
-        public long LeftLegOverride = -1;
-        public long RightArmOverride = -1;
-        public long RightLegOverride = -1;
+        public long LeftArmOverrideStorage;
+        public long LeftLegOverrideStorage;
+        public long RightArmOverrideStorage;
+        public long RightLegOverrideStorage;
         public AvatarSettingsScaleMode ScaleMode = AvatarSettingsScaleMode.PlayerChoice;
-        public long TorsoOverride = -1;
+        public long TorsoOverrideStorage;
     }
 
     [RbxService]
@@ -890,9 +893,9 @@ namespace RobloxFiles
 
     public class AvatarClothingRules : Instance
     {
-        public long ClassicPantsOverride = -1;
-        public long ClassicShirtOverride = -1;
-        public long ClassicTShirtOverride = -1;
+        public long ClassicPantsOverrideStorage;
+        public long ClassicShirtOverrideStorage;
+        public long ClassicTShirtOverrideStorage;
         public AvatarSettingsClothingMode ClothingMode = AvatarSettingsClothingMode.PlayerChoice;
 
         [Obsolete("Use `ClassicPantsOverride` instead.")]
@@ -970,16 +973,16 @@ namespace RobloxFiles
         [Obsolete("Use `TShirtAccessoryOverride` instead.")]
         public long CustomTShirtAccessoryId;
 
-        public long DressSkirtAccessoryOverride = -1;
-        public long JacketAccessoryOverride = -1;
-        public long LeftShoeAccessoryOverride = -1;
+        public long DressSkirtAccessoryOverrideStorage;
+        public long JacketAccessoryOverrideStorage;
+        public long LeftShoeAccessoryOverrideStorage;
         public Vector3 LimitBounds = Vector3.zero;
-        public long PantsAccessoryOverride = -1;
-        public long RightShoeAccessoryOverride = -1;
-        public long ShirtAccessoryOverride = -1;
-        public long ShortsAccessoryOverride = -1;
-        public long SweaterAccessoryOverride = -1;
-        public long TShirtAccessoryOverride = -1;
+        public long PantsAccessoryOverrideStorage;
+        public long RightShoeAccessoryOverrideStorage;
+        public long ShirtAccessoryOverrideStorage;
+        public long ShortsAccessoryOverrideStorage;
+        public long SweaterAccessoryOverrideStorage;
+        public long TShirtAccessoryOverrideStorage;
     }
 
     public class AvatarCollisionRules : Instance
@@ -1072,6 +1075,7 @@ namespace RobloxFiles
     public class StarterGui : BasePlayerGui
     {
         public RolloutState ClipsDescendantsSupportsRotation;
+        public UIInteractionMode InteractionMode = UIInteractionMode.AllowUserChoice;
 
         [Obsolete]
         public bool ResetPlayerGuiOnSpawn = true;
@@ -2130,6 +2134,11 @@ namespace RobloxFiles
     {
     }
 
+    [RbxService]
+    public class DataModelChangeLogService : Instance
+    {
+    }
+
     public abstract class DataModelMesh : Instance
     {
         public Vector3 Offset = Vector3.zero;
@@ -2386,6 +2395,11 @@ namespace RobloxFiles
     public class FaceControls : Instance
     {
         public byte[] InternalOverrideFACSData;
+    }
+
+    public class CustomFaceControls : FaceControls
+    {
+        public string CustomControlNames;
     }
 
     public abstract class FaceInstance : Instance
@@ -4358,6 +4372,23 @@ namespace RobloxFiles
     {
     }
 
+    public class NavigationGenerator : Instance
+    {
+    }
+
+    public class NavigationLink : Instance
+    {
+    }
+
+    public class NavigationModifier : Instance
+    {
+    }
+
+    [RbxService]
+    public class NavigationService : Instance
+    {
+    }
+
     public abstract class NetworkPeer : Instance
     {
     }
@@ -4807,6 +4838,7 @@ namespace RobloxFiles
         public BasePart PrimaryPart;
         public float ScaleFactor = 1;
         public SharedString SlimHash;
+        public SharedString SlimNormalizationData;
         public CFrame WorldPivotData;
     }
 
@@ -4901,7 +4933,6 @@ namespace RobloxFiles
         public PredictiveStreamingMode PredictiveStreamingMode = PredictiveStreamingMode.Default;
         public RejectCharacterDeletions RejectCharacterDeletions;
         public RenderingCacheOptimizationMode RenderingCacheOptimizations;
-        public ReplicateInstanceDestroySetting ReplicateInstanceDestroySetting;
         public ReplicationMode ReplicationFrequency = ReplicationMode.Automatic;
         public ReplicationMode ReplicationThroughput = ReplicationMode.Automatic;
         public AnimatorRetargetingMode Retargeting = AnimatorRetargetingMode.Default;
@@ -4964,8 +4995,19 @@ namespace RobloxFiles
     public class ParticleEmitter : Instance
     {
         public Vector3 Acceleration = Vector3.zero;
+        public NumberSequence AlphaErosion = new NumberSequence(0);
+        public NumberSequence BaseWarpStrength = new NumberSequence(1);
         public float Brightness = 1;
         public ColorSequence Color = new ColorSequence(1, 1, 1);
+        public Content DetailContent = new Content("rbxassetid://122825750317644");
+        public bool DetailEnabled;
+        public NumberRange DetailRotSpeed = new NumberRange(0);
+        public NumberRange DetailRotation = new NumberRange(0);
+        public NumberSequence DetailScrollSpeedX = new NumberSequence(0);
+        public NumberSequence DetailScrollSpeedY = new NumberSequence(0);
+        public NumberSequence DetailSize = new NumberSequence(1);
+        public NumberSequence DetailSquash = new NumberSequence(0);
+        public NumberSequence DetailWarpStrength = new NumberSequence(1);
         public float Drag = 0;
         public NormalId EmissionDirection = NormalId.Top;
         public bool Enabled = true;
@@ -5012,6 +5054,14 @@ namespace RobloxFiles
             set => SpreadAngle = new Vector2(value, value);
         }
 
+        public Content WarpContent = new Content("rbxassetid://109051681185542");
+        public bool WarpEnabled;
+        public NumberRange WarpRotSpeed = new NumberRange(0);
+        public NumberRange WarpRotation = new NumberRange(0);
+        public NumberSequence WarpScrollSpeedX = new NumberSequence(0);
+        public NumberSequence WarpScrollSpeedY = new NumberSequence(0);
+        public NumberSequence WarpSize = new NumberSequence(1);
+        public NumberSequence WarpSquash = new NumberSequence(0);
         public bool WindAffectsDrag;
         public float ZOffset = 0;
     }
@@ -5019,9 +5069,20 @@ namespace RobloxFiles
     public class ParticleEmitter2D : Instance
     {
         public Vector2 Acceleration = Vector2.zero;
+        public NumberSequence AlphaErosion = new NumberSequence(0);
+        public NumberSequence BaseWarpStrength = new NumberSequence(1);
         public float Blend = 0;
         public float Brightness = 1;
         public ColorSequence Color = new ColorSequence(1, 1, 1);
+        public Content DetailContent = new Content("rbxassetid://122825750317644");
+        public bool DetailEnabled;
+        public NumberRange DetailRotSpeed = new NumberRange(0);
+        public NumberRange DetailRotation = new NumberRange(0);
+        public NumberSequence DetailScrollSpeedX = new NumberSequence(0);
+        public NumberSequence DetailScrollSpeedY = new NumberSequence(0);
+        public NumberSequence DetailSize = new NumberSequence(1);
+        public NumberSequence DetailSquash = new NumberSequence(0);
+        public NumberSequence DetailWarpStrength = new NumberSequence(1);
         public float Drag = 0;
         public float EmissionAngle = 0;
         public ParticleEmitter2DEmissionMode EmissionMode = ParticleEmitter2DEmissionMode.BoundingBox;
@@ -5048,6 +5109,14 @@ namespace RobloxFiles
         public Content TextureContent = new Content("rbxasset://textures/particles/sparkles_main.dds");
         public float TimeScale = 1;
         public NumberSequence Transparency = new NumberSequence(0);
+        public Content WarpContent = new Content("rbxassetid://109051681185542");
+        public bool WarpEnabled;
+        public NumberRange WarpRotSpeed = new NumberRange(0);
+        public NumberRange WarpRotation = new NumberRange(0);
+        public NumberSequence WarpScrollSpeedX = new NumberSequence(0);
+        public NumberSequence WarpScrollSpeedY = new NumberSequence(0);
+        public NumberSequence WarpSize = new NumberSequence(1);
+        public NumberSequence WarpSquash = new NumberSequence(0);
         public int ZIndex = 1;
     }
 
@@ -6250,7 +6319,9 @@ namespace RobloxFiles
     public class TextChatCommand : Instance
     {
         public bool AutocompleteVisible = true;
+        public bool DeliverMessage;
         public bool Enabled = true;
+        public TextChatCommandMatchMode MatchMode = TextChatCommandMatchMode.StartsWith;
         public string PrimaryAlias = "";
         public string SecondaryAlias = "";
     }

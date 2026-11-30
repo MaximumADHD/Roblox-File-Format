@@ -1,5 +1,5 @@
 // Auto-generated list of Roblox enums.
-// Updated as of 0.748.0.7481528
+// Updated as of 0.749.0.7491426
 using System;
 
 namespace RobloxFiles.Enums
@@ -1707,6 +1707,7 @@ namespace RobloxFiles.Enums
         Experience = 1,
         Group,
         OAuth,
+        Global,
     }
 
     public enum DominantAxis
@@ -2609,6 +2610,7 @@ namespace RobloxFiles.Enums
         Direction2D,
         Direction3D,
         ViewportPosition,
+        CFrame,
     }
 
     public enum InputBindingType
@@ -2655,6 +2657,7 @@ namespace RobloxFiles.Enums
         WatchPage,
         HomeCarousel,
         FeatureTileAd,
+        InterstitialAd,
     }
 
     public enum InterpolationThrottlingMode
@@ -2978,6 +2981,15 @@ namespace RobloxFiles.Enums
         ButtonDown,
         ButtonLeft,
         ButtonRight,
+        RotationRate = 1061,
+        PitchRate,
+        YawRate,
+        RollRate,
+        LinearAcceleration = 1070,
+        Gravity = 1075,
+        PitchTilt = 1080,
+        RollTilt,
+        SpatialOrientation,
     }
 
     public enum KeyCodeStringFormat
@@ -3331,16 +3343,12 @@ namespace RobloxFiles.Enums
 
     public enum ModerationResultLabel
     {
-        ChildExploitation,
-        SuicideSelfInjuryAndHarmfulBehavior,
-        ThreatsBullyingAndHarassment,
-        TerrorismAndViolentExtremism,
-        DiscriminationSlursAndHateSpeech,
-        RealWorldSensitiveEvents,
-        ViolentContentAndGore,
-        RomanticAndSexualContent,
-        IllegalAndRegulatedGoodsAndActivities,
-        Profanity,
+        Profanity = 9,
+        HighSeverity,
+        Bullying,
+        Discrimination,
+        Violence,
+        RomanticOrSexual,
         Other = 100,
     }
 
@@ -5029,6 +5037,13 @@ namespace RobloxFiles.Enums
         DefaultTextChannels,
     }
 
+    public enum TextChatCommandMatchMode
+    {
+        StartsWith,
+        Exact,
+        WholeWord,
+    }
+
     public enum TextChatMessageStatus
     {
         Unknown = 1,
@@ -5350,6 +5365,13 @@ namespace RobloxFiles.Enums
         Shrink,
         Fill,
         Custom,
+    }
+
+    public enum UIInteractionMode
+    {
+        AllowUserChoice,
+        FocusSelection,
+        VirtualCursor,
     }
 
     public enum UiMessageType
@@ -5756,6 +5778,15 @@ namespace RobloxFiles.Enums
         Turbulence,
         Whistle,
         Foliage,
+    }
+
+    public enum WindowFullscreenMethod
+    {
+        OsWindowControl,
+        KeyboardShortcut,
+        InGameMenu,
+        TitleBar,
+        Programmatic,
     }
 
     public enum WindowState
