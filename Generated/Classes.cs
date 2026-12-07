@@ -1,5 +1,5 @@
 // Auto-generated list of creatable Roblox classes.
-// Updated as of 0.749.0.7491426
+// Updated as of 0.750.0.7502040
 
 using System;
 
@@ -17,10 +17,6 @@ namespace RobloxFiles
     }
 
     public class AppHandle : RbxObject
-    {
-    }
-
-    public class Blob : RbxObject
     {
     }
 
@@ -701,6 +697,7 @@ namespace RobloxFiles
         public AvatarSettingsAnimationClipsMode AnimationClipsMode;
 
         public AvatarSettingsAnimationPacksMode AnimationPacksMode = AvatarSettingsAnimationPacksMode.PlayerChoice;
+        public long CheerEmoteOverride = -1;
         public long ClimbAnimationOverrideStorage;
 
         [Obsolete("Use `ClimbAnimationOverride` instead.")]
@@ -763,15 +760,21 @@ namespace RobloxFiles
         [Obsolete("Use `WalkAnimationOverride` instead.")]
         public long CustomWalkAnimationId;
 
+        public long Dance2EmoteOverride = -1;
+        public long Dance3EmoteOverride = -1;
+        public long DanceEmoteOverride = -1;
         public long FallAnimationOverrideStorage;
         public long IdleAltAnimationOverrideStorage;
         public long IdleAnimationOverrideStorage;
         public long JumpAnimationOverrideStorage;
+        public long LaughEmoteOverride = -1;
         public long MoodAnimationOverrideStorage;
+        public long PointEmoteOverride = -1;
         public long RunAnimationOverrideStorage;
         public long SwimAnimationOverrideStorage;
         public long SwimIdleAnimationOverrideStorage;
         public long WalkAnimationOverrideStorage;
+        public long WaveEmoteOverride = -1;
     }
 
     public class AvatarBodyRules : Instance
@@ -1661,6 +1664,11 @@ namespace RobloxFiles
     public class CompositeValueCurve : Instance
     {
         public CompositeValueCurveType CurveType = CompositeValueCurveType.NumberRange;
+    }
+
+    [RbxService]
+    public class ComputeFunctionEditingService : Instance
+    {
     }
 
     [RbxService]
@@ -3084,6 +3092,7 @@ namespace RobloxFiles
     public class TextChannelWindow : GuiObject
     {
         public FontFace FontFace = FontFace.FromEnum(Enums.Font.BuilderSansMedium);
+        public bool ShowAvatars;
         public TextChannel Target;
         public bool UseDefaultFont = true;
     }
@@ -3102,6 +3111,7 @@ namespace RobloxFiles
     public class VideoFrame : GuiObject
     {
         public InternalVideoUsage InternalVideoUsage;
+        public string InternalVideoUsageLabel;
         public bool Looped;
         public VideoSampleSize MaximumResolution;
         public bool Playing;
@@ -3854,6 +3864,11 @@ namespace RobloxFiles
     }
 
     [RbxService]
+    public class InputDebugService : Instance
+    {
+    }
+
+    [RbxService]
     public class InputReplayService : Instance
     {
     }
@@ -4050,6 +4065,7 @@ namespace RobloxFiles
     public class Lighting : Instance
     {
         public Color3 Ambient = Color3.FromRGB(127, 127, 127);
+        public float AmbientOcclusionIntensity = 1;
         public float Brightness = 1;
         public Color3 ColorShift_Bottom = new Color3();
         public Color3 ColorShift_Top = new Color3();
@@ -4079,7 +4095,17 @@ namespace RobloxFiles
     }
 
     [RbxService]
+    public class LinkedInstanceService : Instance
+    {
+    }
+
+    [RbxService]
     public class LiveScriptingService : Instance
+    {
+    }
+
+    [RbxService]
+    public class LoadedFileService : Instance
     {
     }
 
@@ -4999,7 +5025,7 @@ namespace RobloxFiles
         public NumberSequence BaseWarpStrength = new NumberSequence(1);
         public float Brightness = 1;
         public ColorSequence Color = new ColorSequence(1, 1, 1);
-        public Content DetailContent = new Content("rbxassetid://122825750317644");
+        public Content DetailContent = new Content("rbxassetid://114817445425875");
         public bool DetailEnabled;
         public NumberRange DetailRotSpeed = new NumberRange(0);
         public NumberRange DetailRotation = new NumberRange(0);
@@ -5054,7 +5080,7 @@ namespace RobloxFiles
             set => SpreadAngle = new Vector2(value, value);
         }
 
-        public Content WarpContent = new Content("rbxassetid://109051681185542");
+        public Content WarpContent = new Content("rbxassetid://136564188360271");
         public bool WarpEnabled;
         public NumberRange WarpRotSpeed = new NumberRange(0);
         public NumberRange WarpRotation = new NumberRange(0);
@@ -5074,7 +5100,7 @@ namespace RobloxFiles
         public float Blend = 0;
         public float Brightness = 1;
         public ColorSequence Color = new ColorSequence(1, 1, 1);
-        public Content DetailContent = new Content("rbxassetid://122825750317644");
+        public Content DetailContent = new Content("rbxassetid://114817445425875");
         public bool DetailEnabled;
         public NumberRange DetailRotSpeed = new NumberRange(0);
         public NumberRange DetailRotation = new NumberRange(0);
@@ -5109,7 +5135,7 @@ namespace RobloxFiles
         public Content TextureContent = new Content("rbxasset://textures/particles/sparkles_main.dds");
         public float TimeScale = 1;
         public NumberSequence Transparency = new NumberSequence(0);
-        public Content WarpContent = new Content("rbxassetid://109051681185542");
+        public Content WarpContent = new Content("rbxassetid://136564188360271");
         public bool WarpEnabled;
         public NumberRange WarpRotSpeed = new NumberRange(0);
         public NumberRange WarpRotation = new NumberRange(0);
@@ -5225,6 +5251,7 @@ namespace RobloxFiles
         public string EmulatedCountryCode;
         public string EmulatedGameLocale;
         public bool PlayerEmulationEnabled;
+        public bool PrerollAdEnabled;
         public bool PseudolocalizationEnabled;
         public byte[] SerializedEmulatedPolicyInfo;
         public int TextElongationFactor;
@@ -5380,6 +5407,7 @@ namespace RobloxFiles
         public string ActionText = "Interact";
         public bool AutoLocalize = true;
         public bool ClickablePrompt = true;
+        public string CollisionGroup = "Default";
         public bool Enabled = true;
         public ProximityPromptExclusivity Exclusivity = ProximityPromptExclusivity.OnePerButton;
         public KeyCode GamepadKeyCode = KeyCode.ButtonX;
@@ -6904,6 +6932,7 @@ namespace RobloxFiles
     public class VideoPlayer : Instance
     {
         public InternalVideoUsage InternalVideoUsage;
+        public string InternalVideoUsageLabel;
         public bool Looping;
         public VideoSampleSize MaximumResolution;
         public float PlaybackSpeed = 1;
@@ -6919,6 +6948,11 @@ namespace RobloxFiles
 
     [RbxService]
     public class VideoService : Instance
+    {
+    }
+
+    [RbxService]
+    public class VirtualFileSystem : Instance
     {
     }
 
@@ -7014,6 +7048,10 @@ namespace RobloxFiles
         public Content ReferenceCageMeshContent = Content.None;
         public Vector2 UVMaxBound = Vector2.one * float.MinValue;
         public Vector2 UVMinBound = Vector2.one * float.MaxValue;
+    }
+
+    public class LoadedFile : RbxObject
+    {
     }
 
     public class Logger : RbxObject

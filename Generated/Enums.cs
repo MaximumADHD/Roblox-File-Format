@@ -1,5 +1,5 @@
 // Auto-generated list of Roblox enums.
-// Updated as of 0.749.0.7491426
+// Updated as of 0.750.0.7502040
 using System;
 
 namespace RobloxFiles.Enums
@@ -316,7 +316,8 @@ namespace RobloxFiles.Enums
         SpeedNode,
         SubtractNode,
         OneShotNode,
-        StateMachineNode = 16,
+        CompositeNode,
+        StateMachineNode,
     }
 
     public enum AnimationNodeWaitFor
@@ -1318,7 +1319,8 @@ namespace RobloxFiles.Enums
         DisconnectPrivateServerKickout,
         DisconnectModeratedGame,
         ServerShutdown,
-        ReplicatorTimeout = 290,
+        ServerOutOfMemory,
+        ReplicatorTimeout,
         PlayerRemoved,
         DisconnectOutOfMemoryKeepPlayingLeave,
         DisconnectRomarkEndOfTest,
@@ -3227,6 +3229,13 @@ namespace RobloxFiles.Enums
         Premium,
     }
 
+    public enum MemoryPressure
+    {
+        Normal,
+        Critical,
+        Severe,
+    }
+
     public enum MergeResolution
     {
         None,
@@ -3757,6 +3766,12 @@ namespace RobloxFiles.Enums
         Unknown,
         Active,
         OtherPayer,
+    }
+
+    public enum PlayerPresence
+    {
+        Loading,
+        Connected,
     }
 
     public enum PoseEasingDirection
@@ -5653,6 +5668,12 @@ namespace RobloxFiles.Enums
         Default,
         Disabled,
         Enabled,
+    }
+
+    public enum VirtualFileAccessMode
+    {
+        Read,
+        ReadWrite,
     }
 
     public enum VoiceChatDistanceAttenuationType
