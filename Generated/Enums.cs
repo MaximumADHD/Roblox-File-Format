@@ -1,5 +1,5 @@
 // Auto-generated list of Roblox enums.
-// Updated as of 0.750.0.7502040
+// Updated as of 0.751.423.7510977
 using System;
 
 namespace RobloxFiles.Enums
@@ -4626,6 +4626,15 @@ namespace RobloxFiles.Enums
         RelativeYY,
     }
 
+    public enum SlimEligibilityProblemType
+    {
+        Unknown,
+        PartNotAnchored,
+        HasHumanoid,
+        CsgMissingAssetId,
+        AncestorIsSlimEnabled,
+    }
+
     public enum SlimTintMode
     {
         None,
@@ -5001,6 +5010,12 @@ namespace RobloxFiles.Enums
         Other,
     }
 
+    public enum TerrainCeilingShape
+    {
+        Flat = 1,
+        Arch,
+    }
+
     public enum TerrainFace
     {
         Top,
@@ -5015,6 +5030,19 @@ namespace RobloxFiles.Enums
         Union,
         Difference,
         Intersect,
+    }
+
+    public enum TerrainPlacementAlignmentMode
+    {
+        SurfaceNormal,
+        TargetNormal,
+    }
+
+    public enum TerrainPlacementCoarseMode
+    {
+        Auto,
+        On,
+        Off,
     }
 
     public enum TerrainSolidMergeOperation

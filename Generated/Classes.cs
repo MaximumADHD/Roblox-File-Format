@@ -1,5 +1,5 @@
 // Auto-generated list of creatable Roblox classes.
-// Updated as of 0.750.0.7502040
+// Updated as of 0.751.423.7510977
 
 using System;
 
@@ -4299,6 +4299,7 @@ namespace RobloxFiles
 
         public Content ColorMapContent;
         public PhysicalProperties CustomPhysicalProperties;
+        public float Detiling = 0.5f;
         public Content EmissiveMaskContent;
         public float EmissiveStrength = 1;
         public Color3 EmissiveTint = new Color3(1, 1, 1);
@@ -4329,6 +4330,7 @@ namespace RobloxFiles
         public Content RoughnessMapContent;
         public float StudsPerTile = 10;
         public Content TexturePackContent;
+        public float TextureRotation = 0;
     }
 
     [RbxService]
@@ -4981,6 +4983,31 @@ namespace RobloxFiles
     public class WorldModel : WorldRoot
     {
         public bool UseWorkspaceCollisionGroups;
+    }
+
+    public class ProjectedBoxDecal : PVInstance
+    {
+        public CFrame CFrame;
+        public Color3 Color3;
+        public Content ColorMapContent;
+        public Content MetalnessMapContent;
+        public Content NormalMapContent;
+        public float Rotation;
+        public Content RoughnessMapContent;
+        public Vector3 Size;
+        public Content TextureContent = Content.None;
+        public float TransitionWidth;
+        public float Transparency;
+        public Vector2 UVOffset;
+        public Vector2 UVScale;
+        public int ZIndex;
+    }
+
+    public class TerrainPath : PVInstance
+    {
+        public CFrame CFrame = CFrame.identity;
+        public bool Closed;
+        public byte[] ControlPointData;
     }
 
     public class PackageLink : Instance
@@ -6275,6 +6302,7 @@ namespace RobloxFiles
         }
 
         public Content ColorMapContent;
+        public float Detiling = 0.5f;
         public Content EmissiveMaskContent;
         public float EmissiveStrength = 1;
         public Color3 EmissiveTint = new Color3(1, 1, 1);
@@ -6306,6 +6334,36 @@ namespace RobloxFiles
         public Content RoughnessMapContent;
         public float StudsPerTile = 10;
         public Content TexturePackContent;
+        public float TextureRotation = 0;
+    }
+
+    public class TerrainPathFeature : Instance
+    {
+        public Material CeilingMaterial = Material.Concrete;
+        public TerrainCeilingShape CeilingShape = TerrainCeilingShape.Flat;
+        public Color3 Color3 = new Color3(1, 1, 1);
+        public Content ColorMapContent = Content.None;
+        public float CutAngle = 45;
+        public Material CutWallMaterial = Material.Rock;
+        public float DecalTransitionWidth = 0.1f;
+        public float DecalWidth = 0.9f;
+        public float Depth = 4;
+        public float FillAngle = 45;
+        public Material FillMaterial = Material.Ground;
+        public float MaxCutHeight = 16;
+        public float MaxFillHeight = 16;
+        public Content MetalnessMapContent = Content.None;
+        public Content NormalMapContent = Content.None;
+        public TerrainPath Path;
+        public float Rotation = 0;
+        public Content RoughnessMapContent = Content.None;
+        public bool ShapingEnabled = true;
+        public Content TextureContent = Content.None;
+        public float Transparency = 0;
+        public Vector2 UVOffset = Vector2.zero;
+        public Vector2 UVScale = new Vector2(1, 0.125f);
+        public float Width = 8;
+        public int ZIndex = 1;
     }
 
     public class TerrainRegion : Instance
