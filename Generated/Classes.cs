@@ -1,5 +1,5 @@
 // Auto-generated list of creatable Roblox classes.
-// Updated as of 0.750.0.7502040
+// Updated as of 0.751.0.7511587
 
 using System;
 
@@ -154,6 +154,12 @@ namespace RobloxFiles
             get => AnimationContent;
             set => AnimationContent = value;
         }
+    }
+
+    public class AnimationBinding : Instance
+    {
+        public string SlotName;
+        public Instance Target;
     }
 
     public abstract class AnimationClip : Instance
@@ -600,6 +606,11 @@ namespace RobloxFiles
         public bool IgnoreRotation;
         public bool LockStepIdOffset;
         public int RollbackOffset;
+    }
+
+    [RbxService]
+    public class AuthService : Instance
+    {
     }
 
     public class AvatarAbilityRules : Instance
@@ -1088,7 +1099,7 @@ namespace RobloxFiles
         public bool ShowDevelopmentGui = true;
         public StyleSheet StudioDefaultStyleSheet;
         public StyleSheet StudioInsertWidgetLayerCollectorAutoLinkStyleSheet;
-        public VirtualCursorMode VirtualCursorMode;
+        public VirtualCursorMode VirtualCursorMode = VirtualCursorMode.Default;
     }
 
     public abstract class BaseRemoteEvent : Instance
@@ -1363,6 +1374,7 @@ namespace RobloxFiles
     [RbxService]
     public class BranchService : Instance
     {
+        public byte[] MergeSessionBlob;
     }
 
     [RbxService]
@@ -4400,14 +4412,35 @@ namespace RobloxFiles
 
     public class NavigationGenerator : Instance
     {
+        public CFrame CFrame;
+        public bool Enabled;
+        public NavigationGenerationScope GenerationScope;
+        public int Radius;
     }
 
     public class NavigationLink : Instance
     {
+        public bool Bidirectional;
+        public Attachment EndAttachment;
+        public string Label;
+        public Attachment StartAttachment;
+        public string TraversalType;
+    }
+
+    public class NavigationMeshConfiguration : Instance
+    {
+        public float AgentHeight;
+        public float AgentMaxSlopeAngle;
+        public float AgentMaxStepHeight;
+        public float AgentRadius;
+        public string SupportedMaterials;
     }
 
     public class NavigationModifier : Instance
     {
+        public float ClearanceScale;
+        public string Label;
+        public NavigationModifierMode Mode;
     }
 
     [RbxService]
@@ -5260,6 +5293,13 @@ namespace RobloxFiles
     [RbxService]
     public class PlayerHydrationService : Instance
     {
+    }
+
+    public class PlayerRole : Instance
+    {
+        public Color3 Color = Color3.FromRGB(57, 59, 61);
+        public int Priority = 0;
+        public string Text = "";
     }
 
     [RbxService]
@@ -7098,6 +7138,10 @@ namespace RobloxFiles
     {
     }
 
+    public class TestDiscovery : RbxObject
+    {
+    }
+
     public class TestExecutionContext : RbxObject
     {
     }
@@ -7107,6 +7151,10 @@ namespace RobloxFiles
     }
 
     public class TestResult : RbxObject
+    {
+    }
+
+    public class TestRunRequest : RbxObject
     {
     }
 

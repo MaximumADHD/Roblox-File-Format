@@ -1,5 +1,5 @@
 // Auto-generated list of Roblox enums.
-// Updated as of 0.750.0.7502040
+// Updated as of 0.751.0.7511587
 using System;
 
 namespace RobloxFiles.Enums
@@ -32,6 +32,13 @@ namespace RobloxFiles.Enums
         DressSkirt,
         Eyebrow,
         Eyelash,
+    }
+
+    public enum AccountLinkAvailability
+    {
+        Available,
+        DeviceIneligible,
+        PlayerIneligible,
     }
 
     public enum ActionType
@@ -1396,6 +1403,22 @@ namespace RobloxFiles.Enums
     {
         Connected,
         Disconnected,
+    }
+
+    public enum ContentExportFormat
+    {
+        Gltf,
+        Obj,
+    }
+
+    public enum ContentExportIssue
+    {
+        PermissionNotGranted,
+        GeometryUnavailable,
+        TextureUnavailable,
+        BonesCollapsed,
+        SkinningUnavailable,
+        InvalidSkinningData,
     }
 
     public enum ContentSourceType
@@ -3236,6 +3259,16 @@ namespace RobloxFiles.Enums
         Severe,
     }
 
+    public enum MergeConflictType
+    {
+        DivergedProperty,
+        RemovedModifiedInstance,
+        Cycle,
+        DanglingParent,
+        DanglingReference,
+        PropertyConsistency,
+    }
+
     public enum MergeResolution
     {
         None,
@@ -3249,6 +3282,7 @@ namespace RobloxFiles.Enums
         None,
         Loading,
         Merging,
+        Recovering,
     }
 
     public enum MeshAttribute
@@ -3405,6 +3439,38 @@ namespace RobloxFiles.Enums
         NoOcclusion,
         EnemyOcclusion,
         OccludeAll,
+    }
+
+    public enum NavigationGenerationScope
+    {
+        All,
+        Include,
+        Agent,
+    }
+
+    public enum NavigationModifierMode
+    {
+        Obstacle,
+        Ignored,
+        Excluded,
+    }
+
+    public enum NavigationPathFollowerStatus
+    {
+        Ready,
+        Waiting,
+        TraversingPath,
+        TraversingLink,
+        Arrived,
+        Failed,
+    }
+
+    public enum NavigationPathStatus
+    {
+        Complete,
+        Partial,
+        InvalidStart,
+        Canceled,
     }
 
     public enum NegateOperationHiddenHistory
@@ -3878,6 +3944,16 @@ namespace RobloxFiles.Enums
     {
         Perspective,
         Orthographic,
+    }
+
+    public enum PromptAccountLinkResult
+    {
+        ExternalFlowStarted,
+        InExperienceFlowClosed,
+        DeviceIneligible,
+        PlayerIneligible,
+        ExperienceIneligible,
+        Failed,
     }
 
     public enum PromptCreateAssetResult
@@ -4626,6 +4702,15 @@ namespace RobloxFiles.Enums
         RelativeYY,
     }
 
+    public enum SlimEligibilityProblemType
+    {
+        Unknown,
+        PartNotAnchored,
+        HasHumanoid,
+        CsgMissingAssetId,
+        AncestorIsSlimEnabled,
+    }
+
     public enum SlimTintMode
     {
         None,
@@ -4882,6 +4967,13 @@ namespace RobloxFiles.Enums
         None,
     }
 
+    public enum SyncConflictResolution
+    {
+        Abort,
+        KeepStudio,
+        KeepDisk,
+    }
+
     public enum SystemThemeValue
     {
         error,
@@ -5036,6 +5128,8 @@ namespace RobloxFiles.Enums
         Fail,
         TimedOut,
         Skipped,
+        Cancelled,
+        Unsupported,
     }
 
     public enum TestRunStatus
@@ -5098,6 +5192,7 @@ namespace RobloxFiles.Enums
         OneTimePassword,
         NewPassword,
         NewPasswordShown,
+        AlphanumericCode,
     }
 
     public enum TextTruncate
