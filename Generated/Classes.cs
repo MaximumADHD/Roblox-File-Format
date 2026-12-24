@@ -1,5 +1,5 @@
 // Auto-generated list of creatable Roblox classes.
-// Updated as of 0.751.0.7511598
+// Updated as of 0.751.0.7511604
 
 using System;
 
